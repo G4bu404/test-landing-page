@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: white;
+    background-color: black;
+}
+
+/* HEADER */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: url('https://images.openai.com/thumbnails/url/Wq8Gunicu1mSUVJSUGylr5-al1xUWVCSmqJbkpRnoJdeXJJYkpmsl5yfq5-Zm5ieWmxfaAuUsXL0S7F0Tw5JS4mqKjYoSA_R9Tey9HCJzzB1KvGPSMtMMnMpDgwxswzIzPMpKs42KXPJ8vTULQoMjqrMsbQwL8gpSlcrBgAVPSnb') no-repeat center/cover;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 1.5rem;
+    color: #0f0;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #0f0;
+}
+
+.hamburger {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #0f0;
+}
+
+.signin-btn {
+    background: #0f0;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    color: black;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url('https://images.openai.com/thumbnails/url/EnEp_3icu1mSUVJSUGylr5-al1xUWVCSmqJbkpRnoJdeXJJYkpmsl5yfq5-Zm5ieWmxfaAuUsXL0S7F0Tw52Mk4tCEzNyU0ONAhzijIvSjI2dPXINTUtLM2pMqiqSqn0j_IJK3Q2LE8uscxy9ctI9MlzNo1KT3cLSVcrBgAZ6SoL') no-repeat center/cover;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    padding-left: 5%;
+}
+
+.hero-text h1 {
+    font-size: 4rem;
+    color: #0f0;
+}
+
+.hero-text p {
+    font-size: 1.5rem;
+}
+
+/* ABOUT */
+.about {
+    padding: 5rem 2rem;
+    background: url('https://images.openai.com/thumbnails/url/VZb7vnicu1mSUVJSUGylr5-al1xUWVCSmqJbkpRnoJdeXJJYkpmsl5yfq5-Zm5ieWmxfaAuUsXL0S7F0Tw428zAOD04t8zMPLy8sDXXXdQ7MLPC3rHBMTA1LMyyqdC5OMSpID8syzCuwDHNJdckxNHbKrCh2D0osdVQrBgAW4ins') no-repeat center/cover;
+    background-attachment: fixed;
+}
+
+/* BENEFITS */
+.benefits {
+    padding: 5rem 2rem;
+    background: url('https://images.openai.com/thumbnails/url/8vt-53icu1mUUVJSUGylr5-al1xUWVCSmqJbkpRnoJdeXJJYkpmsl5yfq5-Zm5ieWmxfaAuUsXL0S7F0Tw7OLomPMgzKzsrPDitz9c53DQwKNzQLqjB0DM_PD_ZLrSrzdQ-M8LBIcvEoKEoJNrRM1C019PFMCS9TKwYA0ikpLA') no-repeat center/cover;
+    background-attachment: fixed;
+}
+
+.benefit-icons {
+    display: flex;
+    gap: 2rem;
+    font-size: 2rem;
+}
+
+/* GALLERY */
+.gallery {
+    padding: 5rem 2rem;
+    background: url('https://images.openai.com/thumbnails/url/Wq8Gunicu1mSUVJSUGylr5-al1xUWVCSmqJbkpRnoJdeXJJYkpmsl5yfq5-Zm5ieWmxfaAuUsXL0S7F0Tw5JS4mqKjYoSA_R9Tey9HCJzzB1KvGPSMtMMnMpDgwxswzIzPMpKs42KXPJ8vTULQoMjqrMsbQwL8gpSlcrBgAVPSnb') no-repeat center/cover;
+    background-attachment: fixed;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    padding: 2rem;
+    text-align: center;
+}
+
+footer ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+footer ul li a {
+    color: #0f0;
+    text-decoration: none;
+}
